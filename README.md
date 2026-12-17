@@ -15,3 +15,7 @@ The illustrations use original Canvas paths, strokes, gradients, and seeded prin
 ## Build
 
 With Node 22.18 or later set `MAKEFUN_OUTPUT_DIR` to an empty directory and run `node main.ts`. The official MIT-licensed make.fun export utilities write `game`, `screenshots` and `dossier.json`. The four JPEGs are direct browser captures of play. No dependencies need to be installed. For optional local HTTP preview use `node serve.ts`.
+
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/roserosie010820-pixel/misprint-spot-diff/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/roserosie010820-pixel/misprint-spot-diff/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
