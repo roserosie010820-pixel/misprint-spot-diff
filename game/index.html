@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Misprint · A natural history puzzle</title><link rel="stylesheet" href="folio.css"></head>
+<body><header>
+ <div class="seal"><svg viewBox="0 0 48 44" aria-hidden="true"><path fill="currentColor" d="M23 21Q-8 -11 5 17L11 25Q7 44 21 32L24 41L27 32Q41 44 37 25L43 17Q56 -11 25 21Q31 4 35 2L24 12L13 2Q17 4 23 21"/><path fill="#182e2d" d="M19 22Q5 7 11 19L19 24M29 22Q43 7 37 19L29 24"/></svg></div>
+ <h1>Misprint<small>NATURAL HISTORY &nbsp; / &nbsp; THE PROOF ROOM</small></h1>
+ <div class="tools"><button id="album">Collection <b id="collected">0/8</b></button><button id="audio" aria-label="Sound" title="Sound" aria-pressed="true">♫</button><button id="guide" aria-label="How to play" title="How to play">?</button></div>
+</header>
+<main>
+ <section class="deck"><div class="meta"><span id="volume"></span><h2 id="title"></h2></div>
+ <div class="counter"><strong id="left"></strong><div>left to find<div id="notches"></div></div></div>
+ <div class="clock"><div><span id="time"></span><button id="pause" title="Pause (P)" aria-label="Pause">Ⅱ</button></div><div class="rail"><i id="sand"></i></div></div></section>
+ <div class="folio">
+ <figure><canvas width="1440" height="1060" aria-label="Original illustration"></canvas><svg viewBox="0 0 720 530" aria-hidden="true"></svg><figcaption>01 &nbsp; ORIGINAL</figcaption></figure>
+ <figure><canvas width="1440" height="1060" aria-label="Proof illustration"></canvas><svg viewBox="0 0 720 530" aria-hidden="true"></svg><figcaption>02 &nbsp; PROOF</figcaption></figure>
+ </div>
+ <footer><div class="readout"><strong id="score"></strong><span aria-live="polite" id="feedback"></span></div><div class="tools"><button id="zoom" aria-pressed="false" title="Matched loupe (L)">Loupe <kbd>L</kbd></button><button id="hint" title="Light the area for 4 seconds (H)">Hint <b>2</b></button></div></footer>
+</main>
+<dialog aria-labelledby="heading"><div id="sheet"></div></dialog>
+<script src="engraving.js"></script><script src="specimens.js"></script><script src="plates.js"></script><script src="proofs.js"></script><script src="press.js"></script><script src="desk.js"></script></body></html>
