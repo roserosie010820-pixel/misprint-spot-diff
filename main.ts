@@ -1,6 +1,6 @@
-// Misprint entrypoint: export the game and its play captures.
+// Misprint entrypoint — exports the game plus its play captures.
 // Copies game/ and screenshots/ to the output directory, then
-// builds dossier.json with the make.fun export library.
+// builds dossier.json via the make.fun export library in vendor/.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
